@@ -20,10 +20,14 @@ Things to check in your CV before sending it to an employer:
 * [ ] Includes links to your LinkedIn, Github profile, specific Github projects you want to highlight and a portfolio site if you have one.
 * [ ] All the links you have included work.
 * [ ] The dates are all correct and there are no unexplained gaps.
+* [ ] Dates for jobs, education and certifications include the month and year.
 * [ ] It avoids personal pronouns (e.g. I, me, my).
 * [ ] Written in relevant tenses (i.e. past tense for past experiences, present tense for any project/role you are still working on).
 * [ ] The summary does not contain any generic clichés or buzzwords without a supporting statement.
 * [ ] It has an emphasis on outcomes you delivered, rather than just what you did.
+* [ ] All numbers are true, and you can explain how you got them.
+* [ ] Gives at least one specific example of working with others.
+* [ ] Key technologies are shown being used in a project or role, not only listed.
 * [ ] Includes a project in the experience section.
   * [ ] Includes a technical description of what was developed / what you did.
   * [ ] Includes the goal/benefit of that project.
