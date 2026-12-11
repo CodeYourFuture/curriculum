@@ -71,6 +71,32 @@ Here are some further examples of CV statements enhanced by outcomes and metrics
 1. "Mentored an intern"
 2. "Mentored an intern, helping them successfully deliver their project on time, leading to a job offer at the end of their internship"
 
+### If you don't have work metrics yet
+
+You may not have increased any company's sales with your code, and that's fine. You can still use numbers to show the size and quality of what you did. For example, in your projects and coursework:
+
+* How many people were in the team, and how long you had: "Built a booking app in a team of 4 over 4 weeks"
+* How many people used it: "Tested with 12 volunteers, then fixed the 3 most common problems they reported"
+* Quality you measured: "Raised the Lighthouse accessibility score from 68 to 97"
+* Testing and review: "Wrote 25 tests for the payment form" or "Reviewed 15 pull requests from teammates"
+
+Jobs outside tech count too:
+
+* "Served around 80 customers per shift while training 2 new colleagues"
+* "Reorganised the stock room, cutting the weekly stock count from 4 hours to 2"
+
+Only use numbers which are true and which you can explain in an interview. A clear description without a number is much better than a made up one.
+
+## Showing how you work with others
+
+Software is built by teams, so show that you can work in one. Be specific about who you worked with and what you did, rather than calling yourself a "team player". For example:
+
+* "Agreed an API design with 2 teammates so that frontend and backend work could happen in parallel"
+* "Gave code review feedback to peers on 10 pull requests"
+* "Helped 3 classmates debug their first React apps"
+
+In group work, make it clear which parts were yours and what the team achieved together.
+
 ## Talking about CodeYourFuture
 
 Most employers won't know what CodeYourFuture is. Your CV should make clear what you learnt, and why it's impressive.

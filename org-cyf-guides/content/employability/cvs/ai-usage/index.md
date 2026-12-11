@@ -24,3 +24,12 @@ Different employers vary, however some of the following are common scenarios whe
 - Matching CVs to job description, as we recommend you do above
 - Analysing your LinkedIn to give a wider profile on you than just your CV
 - Analysing the code on your GitHub
+
+## Writing a CV that AI screening can assess
+
+When a company uses AI to match your CV to a job description, it can only work with what you have written. The same things which help a human reader help here too:
+
+- If the job description asks for a skill you have, name it, and show where you used it
+- Be specific: "Built a REST API with Node.js and Express" says much more than "Worked on backend features"
+- Include dates, project details and results, rather than expecting the reader to guess them
+- Be honest. Anything you claim may come up in an interview
