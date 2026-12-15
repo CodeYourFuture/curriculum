@@ -41,6 +41,12 @@ If someone who knows you reads 5 personal statements, they should be able to tel
 
 Here is where you detail any relevant employment experience, in chronological order with the most recent job first. You should think about what the message if you are trying to convey here and tailor it to achieve that, rather than just writing a list of everything you did in every job. You should go into the most detail on the experience that is most relevant, and the experience that is most recent. If education is more important than experience for this job advert, then put the education section above experience. Focus on the experience that is relevant to the job you want.
 
+### Dates and job changes
+
+Give the month and year for when each role started and ended (for example "Mar 2023 - Jan 2024"). Years on their own make it hard to tell whether you were somewhere for two years or two months.
+
+If you were only in a role for a short time, a few words of explanation can help, such as "6-month fixed-term contract", "seasonal role" or "company closed". This is optional, and you don't need to share any personal details.
+
 ### Career Change
 
 If you have changed career, think about what transferrable skilled that you gained in your previous employment that may be relevant. Your previous experience is valuable, don't hide it. Many career changers worry their background isn't relevant, but employers actively value the diverse perspectives and real-world experience you bring. Whatever your background, you've developed skills that matter: working in teams, meeting deadlines, managing stakeholders, handling difficult situations, or leading projects. These are the professional capabilities that help people succeed in their tech careers, and they're often harder to teach than coding itself.
@@ -69,15 +75,19 @@ Choose your 2 best projects to mention here, they should showcase skills that ar
 
 Briefly describe what the project is, whether it is a personal project, or part of an educational course like Code Your Future or otherwise and what is impressive about it. You should also mention if it is a group project, as otherwise the hiring manager may be confused when they look at Github and see lots of commits from others. A long list of tech can be useful but isn't impressive, and as before make sure to highlight any tech that you used that is a requirement for the job you are applying for.  "Designed caching layer to minimise database reads with p90 page loads of 10ms" or "Learnt React in 1 week to build this project" or "In use by several community groups" is more impressive.
 
+Be specific about the technical work. "Built a web app" could mean almost anything, whereas "Built a React frontend which calls a Node.js REST API, storing data in PostgreSQL" shows what you can do. If you thought about how it would work for real users, such as on a slow connection or an old phone, say what you did about it.
+
 Link to both the GitHub for the project (with a good README - [this has some guidelines on how to write one](../../github/pinned-projects)) and a deployed version. Make sure the deployed version is working, and loads quickly.
 
 ## Certifications
 
-Where you have certifications that are relevant they can be included here. For example if you are applying for jobs as a cloud engineer and you have done an Amazon Web Services certification, that would be useful to mention.
+Where you have certifications that are relevant they can be included here. For example if you are applying for jobs as a cloud engineer and you have done an Amazon Web Services certification, that would be useful to mention. Include the month and year you got each one, which shows that you are continuing to learn.
 
 ## Tools and Technologies
 
 You may want to include a section on the the technologies you are familiar with and what level you are at them. Some people like to have this information pulled out into its own section, however it is a matter of personal preference and not necessary. If you do choose to have this section make sure the things you list are relevant and not basic tools such as Microsoft Word or JIRA. It is also helpful to ensure the order of the technologies listed in your CV mirrors their importance within the job description, and so this is something you should tailor per company (don't start your front end tools list with Angular if the role requires React etc.).
+
+A list alone doesn't show that you can use these tools. Make sure the most important ones also appear in your projects or experience, where the reader can see what you did with them.
 
 ## Interests
 
